@@ -8,7 +8,7 @@ Exact Decimal arithmetic, repeated releases, per-step cumulative spend, inclusiv
 
 ## How it works
 
-For sequential releases the basic composition bound adds epsilon and delta separately, including repetition counts. Caps are inclusive and each cumulative row shows whether it remains under both limits. Over-budget plans are reported rather than blocked or executed.
+For sequential releases the basic composition bound adds epsilon and delta separately, including repetition counts. Caps are inclusive and each cumulative row shows whether it remains under both limits. Over-budget plans are reported rather than blocked or executed. Decimal values are limited to 30 digits and exponents from -30 to 30; each count is at most 1,000,000 and each plan at most 100,000 entries.
 
 ## Run
 
