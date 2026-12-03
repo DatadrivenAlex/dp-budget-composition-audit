@@ -17,7 +17,7 @@ def decimal(v, label):
 
 def audit(plan: dict) -> dict:
     with localcontext() as ctx:
-        ctx.prec = 100
+        ctx.prec = 160
         return _audit(plan)
 
 
